@@ -1,6 +1,6 @@
 ## Weather Application Ideas
 Dear Friends,
-Thanks for your time. 
+Thank you for your interest and thank you for your time. 
 ### Introduction
 I am trying to create a weather project. This application will provide weather information like weather forecast , current weather information in details, Advice to the user etc.
 Also I am trying to collect some unique ideas for the application. I am requesting some of your ideas for my application. Thanks for your time.
