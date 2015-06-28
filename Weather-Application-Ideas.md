@@ -1,9 +1,9 @@
 ## Weather Application Ideas
-Dear well wisher/ friends,
-Thanks for your time for me. 
+Dear Friends,
+Thanks for your time. 
 ### Introduction
-I am trying to create a weather project. This is a small introduction to my project. Normally this project will use API to get weather information. The weather information like weather forecast , current weather information etc.
-for which I am trying to develop some unique ideas for the application. For that I am requesting some of your inputs. Thanks for your time.
+I am trying to create a weather project. This application will provide weather information like weather forecast , current weather information in details, Advice to the user etc.
+Also I am trying to collect some unique ideas for the application. I am requesting some of your ideas for my application. Thanks for your time.
 
 ### Current Ideas
 1. Forecast data of max 7 days - It will display weather information like- max/min - temperature, Humidety , wind
